@@ -84,6 +84,28 @@ Used Tableau to communicate patterns in streaming behavior, subscription barrier
 - **53.3%** selected a lower monthly price as the change most likely to increase subscription interest.
 - **62.7%** selected discounted pricing or ad-free listening as their most appealing benefit.
 
+## Tableau Visualizations
+
+The following visualizations were developed as part of my individual contribution to the project.
+
+### 1. Main Adoption Barriers
+
+![Main Adoption Barriers](adoption-barriers.png)
+
+Among confirmed non-subscribers (n = 75), 64% identified existing streaming arrangements as their primary barrier to adoption. This suggests that acquisition strategies should address existing consumer preferences rather than focusing exclusively on pricing.
+
+### 2. Subscription Intention
+
+![Subscription Intention](subscription-intention.png)
+
+Approximately 30.7% of non-subscribers reported being likely or very likely to subscribe within six months, while 22.7% remained neutral, representing a potential audience for targeted engagement.
+
+### 3. Student Verification Knowledge
+
+![Verification Knowledge](Verification%20Knowledge.png)
+
+Approximately 66.7% of non-subscribers were unfamiliar with or unsure about the student verification process, highlighting an opportunity to improve onboarding communication.
+
 ## Strategic Recommendations
 
 - Test targeted student pricing incentives.
