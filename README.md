@@ -101,6 +101,17 @@ Used Tableau to communicate patterns in streaming behavior, subscription barrier
 
 Findings should be interpreted as exploratory rather than causal or nationally representative.
 
+
+## My Contributions
+
+- Developed and refined research questions, hypotheses, and the Qualtrics questionnaire.
+- Cleaned, screened, and prepared survey data for statistical analysis.
+- Organized and structured the dataset to support consistent analysis and visualization.
+- Conducted regression analysis to explore factors influencing subscription intention.
+- Developed Tableau visualizations for the subscription adoption analysis.
+- Translated analytical findings into meaningful business insights.
+- Contributed to project coordination, presentation development, and delivery.
+
 ## Skills Demonstrated
 
 - Data cleaning and preprocessing
